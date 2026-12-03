@@ -1,0 +1,10 @@
+anthropic>=0.40
+openai>=1.40
+requests
+rank_bm25
+sentence-transformers
+transformers
+torch
+pandas
+scikit-learn
+pytest

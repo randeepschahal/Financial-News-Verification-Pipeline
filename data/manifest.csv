@@ -1,0 +1,9 @@
+article_id,file,date,ticker,outlet,url
+googl_q1_gurufocus,data/articles/googl_q1_gurufocus.txt,2024-04-25,GOOGL,GuruFocus,https://finance.yahoo.com/news/alphabet-inc-googl-q1-2024-214204233.html
+googl_q1_moor,data/articles/googl_q1_moor.txt,2024-05-03,GOOGL,Moor Insights,https://moorinsightsstrategy.com/research-notes/alphabet-goog-googl-reports-fy-2024-q1-earnings-highlights-recent-innovations/
+googl_q1_investopedia,data/articles/googl_q1_investopedia.txt,2024-04-25,GOOGL,Investopedia,https://www.investopedia.com/alphabet-q1-2024-earnings-8639197
+googl_q1_cnbc,data/articles/googl_q1_cnbc.txt,2024-04-25,GOOGL,CNBC,https://www.cnbc.com/2024/04/25/alphabet-set-to-report-first-quarter-results-after-market-close.html
+amzn_q1_cnbc,data/articles/amzn_q1_cnbc.txt,2024-04-30,AMZN,CNBC,https://www.cnbc.com/2024/04/30/amazon-amzn-q1-earnings-report-2024.html
+amzn_q1_ig_preview,data/articles/amzn_q1_ig_preview.txt,2024-04-23,AMZN,IG,https://www.ig.com/en/news-and-trade-ideas/amazon-q1-2024-earnings-preview--what-investors-need-to-know-ahe-240423
+amzn_q2_investopedia,data/articles/amzn_q2_investopedia.txt,2024-08-02,AMZN,Investopedia,https://www.investopedia.com/what-we-learned-from-amazon-q2-fy2024-earnings-8687922
+amzn_q2_futurum,data/articles/amzn_q2_futurum.txt,2024-08-02,AMZN,Futurum,https://futurumgroup.com/insights/how-aws-boosted-amazons-q2-2024-earnings/

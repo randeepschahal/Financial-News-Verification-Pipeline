@@ -1,0 +1,29 @@
+# Python / environment
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+
+# Secrets (keys belong in ~/.zshrc, never in the repo)
+.env
+*.key
+
+# Caches: SEC downloads, LLM answers, model files (all regenerable)
+.cache/
+
+# Generated results (rerun the scripts to recreate)
+outputs*/
+errors*.csv
+data/synthetic/
+
+# Full article text: copyrighted, keep it local. URLs + dates live in data/manifest.csv
+data/articles/*
+!data/articles/example.txt
+
+# Evidence corpus: rebuild with `python -m finverify.edgar_corpus ...`
+data/corpus/
+
+# Annotations: keep out until both annotators finish, so labels stay independent.
+# Remove this line after adjudication to version data/annotations/ and data/gold.csv.
+data/annotations/
