@@ -1,6 +1,6 @@
 # Financial Information Verification
 
-Splits financial news articles into individual claims, classifies each as **factual**, **opinion** or **speculative**, and checks factual claims against the company's own SEC filings, labeling them **supported**, **contradicted** or **insufficient evidence**. Insufficient evidence is never treated as false.
+This project splits financial news articles into individual claims, classifies each as **factual**, **opinion** or **speculative**, and checks factual claims against the company's own SEC filings, labeling them **supported**, **contradicted** or **insufficient evidence**. Insufficient evidence is never treated as false.
 
 Research project by Randeep and Lohith (Stevens Institute of Technology).
 
